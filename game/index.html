@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERN BRAWL — Festival of Four Fists</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #160a20; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+    font-family: Trebuchet MS, Verdana, sans-serif; color: #f5e9c8; overflow: hidden; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #2b1a4e;
+    border: 3px solid #f5b942; border-radius: 10px; cursor: pointer; }
+  #help { max-width: 1280px; padding: 10px 14px; font-size: 14px; line-height: 1.5; color: #cbb98a; }
+  #help b { color: #ffd23c; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <b>LANTERN BRAWL — Festival of Four Fists.</b>
+    Two fighters on one lantern bridge, best of 3 rounds, 60-second timer.
+    Arcade ladder: beat Bayu, Nala and Raka, then Champion Sura. Or play a friend in local versus.
+    <b>P1:</b> A/D move, W jump, S block, F jab, G kick (hold F+G = heavy, S+G = sweep), H special, E dash.
+    <b>P2:</b> Arrow keys move/jump/block, K jab, L kick (hold K+L = heavy, ↓+L = sweep), M special, comma dash.
+    Click the ♪ button (top right) or press O to mute. All art, fighters and music are original.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
